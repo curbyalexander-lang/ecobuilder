@@ -1,0 +1,48 @@
+EcoBuild: Qatar restored + working ecosystem model
+==================================================
+
+Upload these 6 files to the GitHub repo (curbyalexander-lang/ecobuilder), replacing the old ones.
+Nothing else changes (landmark-studio.html on GitHub already has Qatar, so leave it alone).
+
+  ecomodel.js              NEW. The whole model: food data, rules, simulation, Model tab, run panel, VR board.
+  ecosystem-builder.html   Qatar restored + your later picture/species updates + the model hooks.
+  game-builder.html        Qatar restored + your later picture/species updates.
+  lifecycle-builder.html   Qatar restored + your later picture/species updates.
+  picture-picker.html      Qatar drawings restored + your later picture/species updates.
+  sizeup.html              Qatar restored + your later Size Up pictures.
+
+How Qatar came back
+The Qatar version was uploaded to GitHub on Nov 24 at 10:13 pm. The uploads at 10:36 pm and 11:07 pm
+(the new plant and animal pictures) replaced those files with copies that didn't have Qatar.
+These files combine the two: everything from the Qatar update, plus everything from the later uploads
+(new pictures, Moose, Mule deer, Geyer willow, and the updated Size Up pictures).
+Please open a Qatar park and check your newest pictures after uploading.
+
+What's new in the model
+- A "3 · Model" tab in the Ecosystem Builder:
+  - The food web draws itself from the organisms you place (arrows point from food to eater).
+  - "Check your food web" warns right away: an animal with nothing to eat, no producers,
+    no decomposers, an animal with only one food, and a role label that doesn't match what it eats.
+  - Every species has rules a student can open and change: starting number, food points needed,
+    babies per year, lifespan, room, and which foods it eats. Edited species are marked "edited",
+    and "Use EcoBuild's rules again" undoes the changes.
+  - Teachers: "Make a challenge link" (years, locked surprise cards, goal). Students who open the
+    link get the challenge in their Model tab, and the model tells them if they met the goal.
+- "Predict and run the model": students pick an organism and draw a dashed prediction on the graph,
+  press Run, and watch the solid lines appear. Populations grow and shrink in the 3D scene at the same time.
+  Afterward they get a summary, a check of each prediction, and an Explain box (saved in the file).
+- Disturbance cards: drought, wildfire, remove a species, disease, invasive species
+  (feral hogs, feral cats, Burmese python, kudzu), new subdivision, and "species arrives later"
+  (for example, wolves returning to Yellowstone).
+- Downloaded ecosystems and gallery pages get two new buttons:
+  "Run the model" (shows the builder's prediction and explanation) and
+  "Break it" (a classmate adds cards, predicts, runs, explains, and downloads a report to turn in).
+- In a VR headset, a "Model" button opens a floating graph board with Run, Drought,
+  Remove top predator, Wildfire and Start over buttons.
+- Every "Native here" species (all national parks and the four Qatar settings) has food data.
+
+Notes
+- Ecosystems downloaded before this update don't have the model. Open one in the builder and download it again to add it.
+- The food data for each organism is at the top of ecomodel.js (section 1), in plain lists, if you want to change what something eats.
+- To avoid losing changes again: before uploading files to GitHub, upload all the files from the same update together,
+  and check that the files you're uploading are the newest ones.
